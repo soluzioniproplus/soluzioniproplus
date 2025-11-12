@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoluzioniProPlus – Servizi per Casa e Azienda</title>
+  <style>
+    :root {
+      --green: #2f5e3d;
+      --light: #f7f7f7;
+      --dark: #2b2b2b;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background-color: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background-color: var(--white);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    header img {
+      height: 60px;
+    }
+
+    header .contacts {
+      text-align: right;
+    }
+
+    header .contacts a {
+      color: var(--green);
+      text-decoration: none;
+      font-weight: bold;
+      display: block;
+    }
+
+    .hero {
+      background: linear-gradient(to bottom, rgba(47,94,61,0.6), rgba(47,94,61,0.6)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover no-repeat;
+      color: var(--white);
+      text-align: center;
+      padding: 7rem 2rem;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      background-color: var(--white);
+      color: var(--green);
+      padding: 0.9rem 1.8rem;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background-color: var(--dark);
+      color: var(--white);
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--green);
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .service {
+      background: var(--white);
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      padding: 2rem;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .service:hover {
+      transform: translateY(-5px);
+    }
+
+    .why {
+      background: var(--green);
+      color: var(--white);
+      border-radius: 15px;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .testimonials {
+      background: var(--white);
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      padding: 2rem;
+    }
+
+    blockquote {
+      font-style: italic;
+      margin: 1.5rem 0;
+      border-left: 4px solid var(--green);
+      padding-left: 1rem;
+    }
+
+    #contatti {
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      background: var(--dark);
+      color: var(--white);
+      padding: 2rem;
+      font-size: 0.9rem;
+    }
+
+    /* Pulsante WhatsApp fisso */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+      transition: 0.3s;
+      z-index: 100;
+      text-decoration: none;
+      font-size: 30px;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      background-color: #1ebe5d;
+    }
+
+    @media (max-width: 768px) {
+      header { flex-direction: column; text-align: center; }
+      .hero h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo-soluzioniproplus.png" alt="Logo SoluzioniProPlus" />
+    <div class="contacts">
+      <a href="tel:+393755277546">📞 +39 375 527 7546</a>
+      <a href="mailto:soluzioniproplus@gmail.com">✉️ soluzioniproplus@gmail.com</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>SoluzioniProPlus</h1>
+    <p>La soluzione completa per sgomberi, traslochi, pulizie, giardinaggio e ristrutturazioni.</p>
+    <a href="https://wa.me/393755277546" class="btn">Scrivici su WhatsApp</a>
+  </section>
+
+  <section id="chi-siamo">
+    <h2>Chi Siamo</h2>
+    <p style="text-align:center;">
+      Siamo un team di professionisti con una missione chiara: offrire servizi efficienti, puntuali e rispettosi dell’ambiente.  
+      Con <strong>SoluzioniProPlus</strong>, ogni intervento — dal trasloco alla ristrutturazione — viene gestito con cura, trasparenza e attenzione ai dettagli.
+    </p>
+  </section>
+
+  <section id="servizi">
+    <h2>I Nostri Servizi</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Sgomberi</h3>
+        <p>Svuotiamo appartamenti, cantine e garage in modo rapido e pulito, gestendo anche lo smaltimento dei materiali.</p>
+      </div>
+      <div class="service">
+        <h3>Traslochi</h3>
+        <p>Ci occupiamo di traslochi completi con mezzi attrezzati e personale qualificato.</p>
+      </div>
+      <div class="service">
+        <h3>Ristrutturazioni</h3>
+        <p>Dalla tinteggiatura ai lavori edili: rinnoviamo i tuoi spazi con materiali di qualità e soluzioni sostenibili.</p>
+      </div>
+      <div class="service">
+        <h3>Giardinaggio</h3>
+        <p>Progettiamo, realizziamo e curiamo spazi verdi rigogliosi e armoniosi, in ogni stagione.</p>
+      </div>
+      <div class="service">
+        <h3>Pulizie</h3>
+        <p>Offriamo servizi di pulizia civili e industriali con prodotti ecologici e risultati eccellenti.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <h2>Perché Sceglierci</h2>
+    <p>✅ Interventi rapidi e puntuali</p>
+    <p>✅ Preventivi chiari e gratuiti</p>
+    <p>✅ Materiali eco-friendly</p>
+    <p>✅ Personale esperto e affidabile</p>
+  </section>
+
+  <section class="testimonials">
+    <h2>Dicono di Noi</h2>
+    <blockquote>“Sgombero rapido e pulizia perfetta. Team serio e cortese.” – Laura R.</blockquote>
+    <blockquote>“Trasloco gestito in modo impeccabile, senza stress. Consigliatissimi.” – Marco B.</blockquote>
+  </section>
+
+  <section id="contatti">
+    <h2>Contatti</h2>
+    <p>📍 Milano e provincia</p>
+    <p>📞 <strong>+39 375 527 7546</strong></p>
+    <p>✉️ <strong>soluzioniproplus@gmail.com</strong></p>
+    <p><a href="https://wa.me/393755277546" class="btn">Scrivici su WhatsApp</a></p>
+  </section>
+
+  <footer>
+    © 2025 SoluzioniProPlus – Tutti i diritti riservati.
+  </footer>
+
+  <!-- Pulsante WhatsApp fisso -->
+  <a href="https://wa.me/393755277546" class="whatsapp-float" target="_blank" title="Scrivici su WhatsApp">💬</a>
+
+</body>
+</html>
